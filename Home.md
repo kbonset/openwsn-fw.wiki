@@ -1,5 +1,5 @@
 # Branches
-* samr21-uart-workaround -- Fragment openserial messages between FW and SW to work around 'busy receiving' error.
+* samr21-uart-workaround -- Provides fragmented openserial messages with SW to work around 'busy receiving' error. Requires a compatible SW branch.
 * samr21-studio-fix -- Atmel Studio project files for 03oos_openwsn project.
 
 ## Test Branches
