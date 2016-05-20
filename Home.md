@@ -2,7 +2,7 @@
 * coap/confirmable -- Adds retries for a confirmable message sent by the opencoap module.
 * coap/confirmable-apps -- Adds a couple of CoAP apps for testing, particularly for coap/confirmable. Built on top of rpl/opstatus branch.
 * coap/recv-refactor -- Refactor opencoap_receive() with helper functions
-* dagroot/src-route2 -- Source route packets downward from the DAG root.
+* dagroot/src-route2 -- Source route packets downward from the DAG root. Relies on a hard-coded DAG for development.
 * nethead-hello -- Sends a small CoAP message as a kind of 'Hello World' use of CoAP in firmware. The message content isn't relevant, and is derived from a separate project.
 * rpl/opstatus -- Adds a state machine to RPL for overall operational status.
 * samr21-studio-fix -- Atmel Studio project files for 03oos_openwsn project.
